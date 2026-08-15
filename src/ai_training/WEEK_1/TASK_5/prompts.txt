@@ -1,0 +1,20 @@
+What is Python?
+What is machine learning?
+What is deep learning?
+What is an API?
+What is HTTP?
+What is a database?
+What is SQL?
+What is a neural network?
+What is a GPU?
+What is cloud computing?
+What is Docker?
+What is Kubernetes?
+What is Git?
+What is a REST API?
+What is JSON?
+What is authentication?
+What is encryption?
+What is a transformer?
+What is an LLM?
+What is tokenization?
