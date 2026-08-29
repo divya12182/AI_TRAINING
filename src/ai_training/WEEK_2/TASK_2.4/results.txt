@@ -1,0 +1,38 @@
+Run 25/50... success
+Run 26/50... success
+Run 27/50... success
+Run 28/50... success
+Run 29/50... success
+Run 30/50... success
+Run 31/50... success
+Run 32/50... success
+Run 33/50... success
+Run 34/50... recovered
+Run 35/50... success
+Run 36/50... success
+Run 37/50... success
+Run 38/50... success
+Run 39/50... success
+Run 40/50... success
+Run 41/50... success
+Run 42/50... success
+Run 43/50... success
+Run 44/50... recovered
+Run 45/50... success
+Run 46/50... success
+Run 47/50... success
+Run 48/50... success
+Run 49/50... success
+Run 50/50... success
+
+============================================================
+RESULTS
+============================================================
+Total runs:        50
+Crashed (BAD):     0
+Success (1st try): 45
+Recovered (retry): 5
+Failed (reported): 0
+
+Zero crashes: YES
+Every non-success either recovered or cleanly reported: YES
