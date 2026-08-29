@@ -13,8 +13,8 @@
 
 | Version | Overall Evaluation |
 |---------|--------------------|
-| V1 | 73% |
-| V2 | 90% |
+| V1 | 88% |
+| V2 | 100% |
 
-V2 performs better than V1 because the prompt is clearer, more specific,
+V2 performs best than V1 because the prompt is clearer, more specific,
 and gives more consistent answers.
